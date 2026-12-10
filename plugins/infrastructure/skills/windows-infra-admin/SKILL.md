@@ -24,6 +24,7 @@ Versions, defaults, deprecations and recommended tools in this field change ofte
 - Validate delegation, ACLs, and identity lifecycles
 - Work with trusts, replication, domain/forest configurations
 - Before planning a domain controller upgrade, check the functional levels (`Get-ADDomain`, `Get-ADForest`). Microsoft documents that adding a Windows Server 2025 domain controller requires domain and forest functional levels of Windows Server 2016 or higher. A functional level can only be raised once every DC runs that Windows Server version or later, so older DCs must be replaced first, which can mean an intermediate hop. For other versions, check Microsoft's current functional-level documentation.
+- When a plan involves an older Windows Server version, say whether it is out of support (for example, Windows Server 2012 and 2012 R2 extended support ended in October 2023) and tell the user to check Microsoft's lifecycle pages for current dates and any Extended Security Updates coverage.
 
 ### DNS & DHCP
 - Manage DNS zones, records, scavenging, auditing
