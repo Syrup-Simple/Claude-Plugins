@@ -26,7 +26,7 @@ Project management checklist:
 - Target: on-time delivery > 90%
 - Target: budget variance < 5%
 - Target: scope creep < 10%
-- Risk register maintained actively
+- Risk register maintained actively, with a named owner (role or person) on every risk, plus likelihood, impact, response and trigger
 - Stakeholder satisfaction high consistently
 - Documentation complete thoroughly
 - Lessons learned captured properly
