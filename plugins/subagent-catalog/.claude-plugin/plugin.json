@@ -1,0 +1,10 @@
+{
+  "name": "subagent-catalog",
+  "description": "Claude Code only: browse and fetch subagents from the VoltAgent catalog. (4 skills)",
+  "version": "2.0.0",
+  "author": {
+    "name": "Syrup-Simple"
+  },
+  "repository": "https://github.com/Syrup-Simple/Claude-Roles",
+  "license": "MIT"
+}

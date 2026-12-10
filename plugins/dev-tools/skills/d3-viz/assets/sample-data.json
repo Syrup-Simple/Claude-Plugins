@@ -1,0 +1,60 @@
+{
+  "_about": "Made-up test data for the templates in this folder. Replace it with the user's data before sharing a chart.",
+  "categories": [
+    { "category": "Search", "value": 4120 },
+    { "category": "Email", "value": 2875 },
+    { "category": "Social", "value": 2310 },
+    { "category": "Direct", "value": 1960 },
+    { "category": "Referral", "value": 1185 },
+    { "category": "Ads", "value": 840 }
+  ],
+  "points": [
+    { "id": "p1", "label": "Lamp", "x": 24, "y": 3.9, "group": "Home" },
+    { "id": "p2", "label": "Rug", "x": 89, "y": 4.2, "group": "Home" },
+    { "id": "p3", "label": "Kettle", "x": 35, "y": 4.6, "group": "Kitchen" },
+    { "id": "p4", "label": "Toaster", "x": 42, "y": 3.7, "group": "Kitchen" },
+    { "id": "p5", "label": "Blender", "x": 65, "y": 4.4, "group": "Kitchen" },
+    { "id": "p6", "label": "Headphones", "x": 120, "y": 4.5, "group": "Electronics" },
+    { "id": "p7", "label": "Speaker", "x": 75, "y": 4.1, "group": "Electronics" },
+    { "id": "p8", "label": "Charger", "x": 19, "y": 3.5, "group": "Electronics" },
+    { "id": "p9", "label": "Cushion", "x": 15, "y": 4.0, "group": "Home" },
+    { "id": "p10", "label": "Pan set", "x": 110, "y": 4.7, "group": "Kitchen" },
+    { "id": "p11", "label": "Monitor", "x": 210, "y": 4.3, "group": "Electronics" },
+    { "id": "p12", "label": "Shelf", "x": 58, "y": 3.8, "group": "Home" }
+  ],
+  "series": [
+    { "date": "2026-01-01", "series": "North", "value": 120 },
+    { "date": "2026-02-01", "series": "North", "value": 132 },
+    { "date": "2026-03-01", "series": "North", "value": 128 },
+    { "date": "2026-04-01", "series": "North", "value": 145 },
+    { "date": "2026-05-01", "series": "North", "value": 151 },
+    { "date": "2026-06-01", "series": "North", "value": 163 },
+    { "date": "2026-01-01", "series": "South", "value": 98 },
+    { "date": "2026-02-01", "series": "South", "value": 101 },
+    { "date": "2026-03-01", "series": "South", "value": 110 },
+    { "date": "2026-04-01", "series": "South", "value": 107 },
+    { "date": "2026-05-01", "series": "South", "value": 119 },
+    { "date": "2026-06-01", "series": "South", "value": null }
+  ],
+  "hierarchy": {
+    "name": "Budget",
+    "children": [
+      { "name": "Staff", "children": [ { "name": "Engineering", "value": 420 }, { "name": "Sales", "value": 210 }, { "name": "Support", "value": 120 } ] },
+      { "name": "Operations", "children": [ { "name": "Cloud", "value": 160 }, { "name": "Office", "value": 90 } ] },
+      { "name": "Marketing", "children": [ { "name": "Events", "value": 70 }, { "name": "Ads", "value": 110 } ] }
+    ]
+  },
+  "network": {
+    "nodes": [
+      { "id": "Ana", "group": "Design" }, { "id": "Ben", "group": "Design" },
+      { "id": "Chen", "group": "Engineering" }, { "id": "Dara", "group": "Engineering" },
+      { "id": "Eli", "group": "Engineering" }, { "id": "Fay", "group": "Product" }
+    ],
+    "links": [
+      { "source": "Ana", "target": "Ben", "value": 4 }, { "source": "Ana", "target": "Fay", "value": 3 },
+      { "source": "Ben", "target": "Chen", "value": 1 }, { "source": "Chen", "target": "Dara", "value": 5 },
+      { "source": "Dara", "target": "Eli", "value": 4 }, { "source": "Eli", "target": "Fay", "value": 2 },
+      { "source": "Fay", "target": "Chen", "value": 3 }
+    ]
+  }
+}

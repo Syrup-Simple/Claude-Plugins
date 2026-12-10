@@ -1,0 +1,10 @@
+{
+  "name": "meta-orchestration",
+  "description": "Coordination roles for multi-step and multi-agent work; best in Claude Code. (11 skills)",
+  "version": "2.0.0",
+  "author": {
+    "name": "Syrup-Simple"
+  },
+  "repository": "https://github.com/Syrup-Simple/Claude-Roles",
+  "license": "MIT"
+}

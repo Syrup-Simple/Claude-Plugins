@@ -1,0 +1,10 @@
+{
+  "name": "business-product",
+  "description": "Business, product and project roles: analysts, product and project managers, marketing, sales, legal and compliance. (12 skills)",
+  "version": "2.0.0",
+  "author": {
+    "name": "Syrup-Simple"
+  },
+  "repository": "https://github.com/Syrup-Simple/Claude-Roles",
+  "license": "MIT"
+}
