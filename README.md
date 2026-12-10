@@ -4,6 +4,12 @@ Reviewed, fact-checked skills for Claude, packaged as Claude Code plugins.
 Each skill also works in claude.ai chat: it uses project files and shell
 commands in Claude Code, and works from pasted code and attachments in chat.
 
+## Which to use
+
+- **Claude Code** (terminal, IDE, or the Code tab of the desktop app): install the plugins below.
+- **claude.ai chat**: upload the `.skill` files from the downloads below. Chat uses the skills
+  uploaded to your account, so upload them even if you also installed the plugins.
+
 ## Install in Claude Code
 
 ```
@@ -13,11 +19,16 @@ commands in Claude Code, and works from pasted code and attachments in chat.
 
 For example `/plugin install book-frameworks@syrup-simple-skills`.
 
-## Use in claude.ai
+## Download for claude.ai
 
-Zip a skill's folder (the folder that holds its `SKILL.md`) and upload it in
-claude.ai's Skills settings. Skills that need Claude Code's
-tools have a chat edition in [`chat/`](chat/); upload that one instead.
+Every skill is ready to upload as a `.skill` file. Download them all at once:
+
+- **[All skills](downloads/all-skills.zip)** (190 `.skill` files in one zip)
+- Or one plugin's skills: [book-frameworks](downloads/book-frameworks.zip), [dev-tools](downloads/dev-tools.zip), [business-product](downloads/business-product.zip), [core-development](downloads/core-development.zip), [data-ai](downloads/data-ai.zip), [developer-experience](downloads/developer-experience.zip), [infrastructure](downloads/infrastructure.zip), [language-specialists](downloads/language-specialists.zip), [meta-orchestration](downloads/meta-orchestration.zip), [quality-security](downloads/quality-security.zip), [research-analysis](downloads/research-analysis.zip), [specialized-domains](downloads/specialized-domains.zip), [subagent-catalog](downloads/subagent-catalog.zip).
+
+Unzip the download, then upload each `.skill` file in claude.ai's Skills settings.
+The files in the zips already use the chat editions where a skill has one, so they
+work in claude.ai chat without Claude Code's tools.
 
 ## Plugins (190 skills)
 
