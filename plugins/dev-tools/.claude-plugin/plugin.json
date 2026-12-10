@@ -2,7 +2,7 @@
   "name": "dev-tools",
   "displayName": "Developer tools",
   "description": "Hands-on technical skills: d3.js charts, ffmpeg video processing, ffuf web fuzzing (authorized testing only), iOS Simulator automation, and network/IT engineering.",
-  "version": "2.0.0",
+  "version": "2.1.0",
   "author": { "name": "Syrup-Simple" },
   "repository": "https://github.com/Syrup-Simple/Claude-Plugins"
 }

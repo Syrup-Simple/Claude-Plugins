@@ -1,7 +1,7 @@
 {
   "name": "quality-security",
   "description": "Quality and security roles: code review, testing, QA, accessibility, debugging, audits and penetration testing. (16 skills)",
-  "version": "2.0.0",
+  "version": "2.1.0",
   "author": {
     "name": "Syrup-Simple"
   },

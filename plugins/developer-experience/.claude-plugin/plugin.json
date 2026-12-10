@@ -1,7 +1,7 @@
 {
   "name": "developer-experience",
   "description": "Developer-experience roles: build, tooling, CLI, documentation, refactoring, dependency and git workflow. (14 skills)",
-  "version": "2.0.0",
+  "version": "2.1.0",
   "author": {
     "name": "Syrup-Simple"
   },
