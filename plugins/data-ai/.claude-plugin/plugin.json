@@ -1,0 +1,10 @@
+{
+  "name": "data-ai",
+  "description": "Data and AI roles: data engineering, analysis and science, ML and MLOps, LLM architecture, NLP and prompt engineering. (13 skills)",
+  "version": "2.0.0",
+  "author": {
+    "name": "Syrup-Simple"
+  },
+  "repository": "https://github.com/Syrup-Simple/Claude-Roles",
+  "license": "MIT"
+}

@@ -1,0 +1,74 @@
+{
+  "name": "syrup-simple-skills",
+  "owner": {
+    "name": "Syrup-Simple"
+  },
+  "description": "Personal skill bank: owned, reviewed versions of the skills used in claude.ai and Claude Code, from book frameworks and dev tools to role skills.",
+  "plugins": [
+    {
+      "name": "book-frameworks",
+      "source": "./plugins/book-frameworks",
+      "description": "Frameworks from business, design and software books."
+    },
+    {
+      "name": "dev-tools",
+      "source": "./plugins/dev-tools",
+      "description": "d3.js, ffmpeg, ffuf, iOS Simulator, and network/IT skills."
+    },
+    {
+      "name": "business-product",
+      "source": "./plugins/business-product",
+      "description": "Business, product and project roles: analysts, product and project managers, marketing, sales, legal and compliance."
+    },
+    {
+      "name": "core-development",
+      "source": "./plugins/core-development",
+      "description": "Core development roles: frontend, backend, full-stack, mobile, API, GraphQL, microservices and design hand-off."
+    },
+    {
+      "name": "data-ai",
+      "source": "./plugins/data-ai",
+      "description": "Data and AI roles: data engineering, analysis and science, ML and MLOps, LLM architecture, NLP and prompt engineering."
+    },
+    {
+      "name": "developer-experience",
+      "source": "./plugins/developer-experience",
+      "description": "Developer-experience roles: build, tooling, CLI, documentation, refactoring, dependency and git workflow."
+    },
+    {
+      "name": "infrastructure",
+      "source": "./plugins/infrastructure",
+      "description": "Infrastructure roles: cloud, DevOps, Kubernetes, Terraform, networking, SRE, security engineering and Windows/Azure admin."
+    },
+    {
+      "name": "language-specialists",
+      "source": "./plugins/language-specialists",
+      "description": "Language and framework specialists, from Python, TypeScript, Go and Rust to Rails, Django, Spring and .NET."
+    },
+    {
+      "name": "meta-orchestration",
+      "source": "./plugins/meta-orchestration",
+      "description": "Coordination roles for multi-step and multi-agent work; best in Claude Code."
+    },
+    {
+      "name": "quality-security",
+      "source": "./plugins/quality-security",
+      "description": "Quality and security roles: code review, testing, QA, accessibility, debugging, audits and penetration testing."
+    },
+    {
+      "name": "research-analysis",
+      "source": "./plugins/research-analysis",
+      "description": "Research roles: market, competitive, trend, data and scientific-literature research."
+    },
+    {
+      "name": "specialized-domains",
+      "source": "./plugins/specialized-domains",
+      "description": "Specialized domains: fintech, payments, blockchain, healthcare admin, IoT, embedded, games and more."
+    },
+    {
+      "name": "subagent-catalog",
+      "source": "./plugins/subagent-catalog",
+      "description": "Claude Code only: browse and fetch subagents from the VoltAgent catalog."
+    }
+  ]
+}

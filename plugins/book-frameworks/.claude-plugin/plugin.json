@@ -1,0 +1,9 @@
+{
+  "name": "book-frameworks",
+  "displayName": "Book frameworks",
+  "description": "41 skills that apply frameworks from well-known business, design and software books (Made to Stick, Clean Code, The Mom Test and others). Vendored from wondelai/skills with affiliate tags removed.",
+  "version": "2.0.0",
+  "author": { "name": "Syrup-Simple" },
+  "repository": "https://github.com/Syrup-Simple/Claude-Plugins",
+  "license": "MIT"
+}

@@ -1,0 +1,10 @@
+{
+  "name": "language-specialists",
+  "description": "Language and framework specialists, from Python, TypeScript, Go and Rust to Rails, Django, Spring and .NET. (30 skills)",
+  "version": "2.0.0",
+  "author": {
+    "name": "Syrup-Simple"
+  },
+  "repository": "https://github.com/Syrup-Simple/Claude-Roles",
+  "license": "MIT"
+}
