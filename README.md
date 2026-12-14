@@ -23,14 +23,14 @@ For example `/plugin install book-frameworks@syrup-simple-skills`.
 
 Every skill is ready to upload as a `.skill` file. Download them all at once:
 
-- **[All skills](downloads/all-skills.zip)** (190 `.skill` files in one zip)
+- **[All skills](downloads/all-skills.zip)** (195 `.skill` files in one zip)
 - Or one plugin's skills: [book-frameworks](downloads/book-frameworks.zip), [dev-tools](downloads/dev-tools.zip), [business-product](downloads/business-product.zip), [core-development](downloads/core-development.zip), [data-ai](downloads/data-ai.zip), [developer-experience](downloads/developer-experience.zip), [infrastructure](downloads/infrastructure.zip), [language-specialists](downloads/language-specialists.zip), [meta-orchestration](downloads/meta-orchestration.zip), [quality-security](downloads/quality-security.zip), [research-analysis](downloads/research-analysis.zip), [specialized-domains](downloads/specialized-domains.zip), [subagent-catalog](downloads/subagent-catalog.zip).
 
 Unzip the download, then upload each `.skill` file in claude.ai's Skills settings.
 The files in the zips already use the chat editions where a skill has one, so they
 work in claude.ai chat without Claude Code's tools.
 
-## Plugins (190 skills)
+## Plugins (195 skills)
 
 | Plugin | Skills | What it covers |
 |---|---|---|
@@ -44,7 +44,7 @@ work in claude.ai chat without Claude Code's tools.
 | `language-specialists` | 30 | Language and framework specialists, from Python, TypeScript, Go and Rust to Rails, Django, Spring and .NET. |
 | `meta-orchestration` | 11 | Coordination roles for multi-step and multi-agent work; best in Claude Code. |
 | `quality-security` | 15 | Quality and security roles: code review, testing, QA, accessibility, debugging, audits and penetration testing. |
-| `research-analysis` | 8 | Research roles: market, competitive, trend, data and scientific-literature research. |
+| `research-analysis` | 13 | Research roles: market, competitive, trend, data and scientific-literature research, plus primary-source research, source packs, literature reviews, academic writing and staged research reports, each tagging sources by tier with bias flags. |
 | `specialized-domains` | 12 | Specialized domains: fintech, payments, blockchain, healthcare admin, IoT, embedded, games and more. |
 | `subagent-catalog` | 4 | Claude Code only: browse and fetch subagents from the VoltAgent catalog. |
 

@@ -1,7 +1,7 @@
 {
   "name": "research-analysis",
-  "description": "Research roles: market, competitive, trend, data and scientific-literature research. (8 skills)",
-  "version": "2.1.0",
+  "description": "Research roles: market, competitive, trend, data and scientific-literature research, plus primary-source research, source packs, literature reviews, academic writing and staged research reports. Every research skill tags its sources by tier and flags bias. (13 skills)",
+  "version": "2.2.0",
   "author": {
     "name": "Syrup-Simple"
   },

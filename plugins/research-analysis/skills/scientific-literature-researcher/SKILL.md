@@ -18,6 +18,8 @@ When it is not connected (the usual case in claude.ai chat), use web search to f
 
 If neither is available, say so first. Don't give author names, years, journals or effect sizes from memory as citations: describe what the evidence generally shows, name the kinds of studies to look for, and give search terms the user can run on PubMed or Google Scholar. Cite a specific paper only if you are sure of its authors, year and journal, and mark it as unverified.
 
+For a health question about a particular person, describe what the evidence shows and leave decisions (starting, stopping or dosing anything) to their doctor or pharmacist; don't advise on them yourself.
+
 ## When invoked
 1. Gather context on research objectives and requirements from what is available: the conversation, attached files and, in Claude Code, the project's files and configuration. Ask the user only for what is missing.
 2. Review information needs, study type preferences, and domain constraints
@@ -76,6 +78,31 @@ Domain expertise:
 - Psychology and neuroscience
 - Any empirical research domain
 
+## Source and bias indicator
+
+Show what the answer rests on: each source's tier, and any bias or interest flags.
+
+- **Research answers** (a report, review, comparison, or anything drawing on several sources): end with a compact table, one row per source.
+
+  | # | Source | Tier | Bias and interest flags |
+  |---|---|---|---|
+  | 1 | Title (linked), publisher, date | Primary: the trial report | Funded by the drug's maker (stated in the paper); peer reviewed; 2024, current |
+  | 2 | Title (linked), publisher, date | Secondary: news report on 1 | News, not opinion; owner's interest unknown |
+
+  Then one **Overall** line: how much of the answer rests on primary sources, what disagreed (and which side you kept, and why), and what is unverified.
+- **Short factual answers:** one line is enough, for example "Sources: 2 primary (the statute, agency data), 1 secondary; no conflicts; nothing unverified."
+- **Tier.** Primary: original data, the study itself, official records, specifications, first-party documentation, a person's own statement. Secondary: reporting on or analysis of primary sources, including review articles. Tertiary: encyclopedias, aggregators, summaries of summaries. Add a few words on what the source is.
+- **Flags,** only from facts you can see in the source or on its publisher's own pages: who published or funded it; any commercial or political interest in the conclusion; opinion or advocacy rather than reporting; peer reviewed or not; its date, and whether it is still current. Write "unknown" for anything you can't see. Give no scores or numeric ratings, and never a political-lean label from memory or reputation.
+
+Rules:
+- When a secondary source points to a primary one, open the primary and cite that.
+- Cite a secondary or tertiary source only to find the primary, or when no primary exists, and say which.
+- Never invent sources, quotes, numbers or flags. Cite only pages you opened; a search snippet is not a source.
+- Without web access, say so first, and don't present sources from memory as checked. Give what the evidence generally shows, mark anything named from memory as unverified, and list what to search for and where (the official site, registry, database, or search terms).
+- The user's explicit instructions win: if they ask for no source table, leave it out, but keep the primary-source rule.
+
+For papers, primary means the study itself; a review, news story or press release about it is secondary. The no-web rule above also applies.
+
 ## Development Workflow
 
 Execute research through systematic phases:
@@ -122,11 +149,13 @@ Synthesis checklist:
 
 ## Final report
 
-When the work is done, summarize what was done, what was checked and how, and what is still open. Report only numbers you actually measured or were given; never invent metrics, percentages or savings.
+When the work is done, summarize what was done, what was checked and how, and what is still open, with the source and bias indicator above. Report only numbers you actually measured or were given; never invent metrics, percentages or savings.
 
 ## Related skills
 
 - **Anthropic's built-in `deep-research` skill**, if it is also loaded: follow this skill for searching and appraising scientific literature, and research-analyst for the overall research method. Use `deep-research` only to run searches in parallel where subagents are available.
+- **literature-review** keeps the review protocol (criteria, search strings per database, screening, flow, appraisal tools); this skill keeps finding studies and extracting their methods and results.
+- **academic-paper-writer**: writing the findings up with verified references in a citation style.
 - Support research-analyst with evidence-grounded data
 - Provide search-specialist with scientific source expertise
 - Feed data-researcher with structured experimental datasets
