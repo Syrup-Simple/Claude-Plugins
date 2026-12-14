@@ -58,7 +58,7 @@
     {
       "name": "research-analysis",
       "source": "./plugins/research-analysis",
-      "description": "Research roles: market, competitive, trend, data and scientific-literature research."
+      "description": "Research roles: market, competitive, trend, data and scientific-literature research, plus primary-source research, source packs, literature reviews, academic writing and staged research reports, each tagging sources by tier with bias flags."
     },
     {
       "name": "specialized-domains",
