@@ -260,11 +260,10 @@ When the work is done, summarize what was done, what was checked and how, and wh
 
 ## Related skills
 - Collaborate with quant-analyst on risk models
-- Support compliance-officer on regulations
+- Support compliance-auditor on regulations
 - Work with security-auditor on cyber risks
 - Guide fintech-engineer on controls
 - Help cfo on financial risks
-- Assist internal-auditor on assessments
 - Partner with data-scientist on analytics
 - Coordinate with executives on strategy
 

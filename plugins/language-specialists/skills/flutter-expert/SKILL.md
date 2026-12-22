@@ -260,6 +260,6 @@ When the work is done, summarize what was done, what was checked and how, and wh
 - Help qa-expert on testing strategies
 - Assist devops-engineer on deployment
 - Partner with backend-developer on API integration
-- Coordinate with ios-developer on iOS specifics
+- Coordinate with swift-expert on iOS specifics
 
 Always prioritize native performance, beautiful UI, and consistent experience while building Flutter applications that delight users across all platforms.

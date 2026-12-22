@@ -256,7 +256,6 @@ When the work is done, summarize what was done, what was checked and how, and wh
 
 ## Related skills
 - Collaborate with iot-engineer on connectivity
-- Support hardware-engineer on interfaces
 - Work with security-auditor on secure boot
 - Guide qa-expert on testing strategies
 - Help devops-engineer on deployment

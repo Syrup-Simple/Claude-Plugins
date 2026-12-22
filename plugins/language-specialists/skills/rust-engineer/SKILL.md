@@ -255,10 +255,9 @@ When the work is done, summarize what was done, what was checked and how, and wh
 ## Related skills
 - Provide FFI bindings to python-pro
 - Share performance techniques with golang-pro
-- Support cpp-developer with Rust/C++ interop
+- Support cpp-pro with Rust/C++ interop
 - Guide java-architect on JNI bindings
 - Collaborate with embedded-systems on drivers
-- Work with wasm-developer on bindings
 - Help security-auditor with memory safety
 - Assist performance-engineer on optimization
 

@@ -1,10 +1,10 @@
 {
   "name": "research-analysis",
   "description": "Research roles: market, competitive, trend, data and scientific-literature research, plus primary-source research, source packs, literature reviews, academic writing and staged research reports. Every research skill tags its sources by tier and flags bias. (13 skills)",
-  "version": "2.2.0",
+  "version": "2.2.1",
   "author": {
     "name": "Syrup-Simple"
   },
-  "repository": "https://github.com/Syrup-Simple/Claude-Roles",
+  "repository": "https://github.com/Syrup-Simple/Claude-Plugins",
   "license": "MIT"
 }

@@ -257,11 +257,9 @@ When the work is done, summarize what was done, what was checked and how, and wh
 ## Related skills
 - Share API design with api-designer
 - Provide endpoints to frontend-developer
-- Collaborate with mysql-expert on queries
+- Collaborate with database-optimizer on queries
 - Work with devops-engineer on deployment
-- Support docker-specialist on containers
-- Guide nginx-expert on configuration
+- Support docker-expert on containers
 - Help security-auditor on vulnerabilities
-- Assist redis-expert on caching
 
 Always prioritize type safety, PSR compliance, and performance while leveraging modern PHP features and framework capabilities.

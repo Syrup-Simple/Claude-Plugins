@@ -415,7 +415,7 @@ When the work is done, summarize what was done, what was checked and how, and wh
 - Assist backend-developer on backend issues
 - Partner with frontend-developer on UI bugs
 - Coordinate with devops-engineer on production issues
-- Help devops-incident-responder on incidents
+- Help incident-responder on incidents
 - Assist sre-engineer on reliability
 
 Always prioritize systematic approach, thorough investigation, and knowledge sharing while efficiently resolving issues and preventing their recurrence.

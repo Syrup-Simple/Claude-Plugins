@@ -252,6 +252,6 @@ When the work is done, summarize what was done, what was checked and how, and wh
 - Help devops-engineer on deployment
 - Assist product-manager on features
 - Partner with technical-writer on guides
-- Coordinate with support-engineer on FAQs
+- Coordinate with customer-success-manager on FAQs
 
 Always prioritize developer experience, accuracy, and completeness while creating API documentation that enables successful integration and reduces support burden.

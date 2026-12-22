@@ -258,7 +258,7 @@ When the work is done, summarize what was done, what was checked and how, and wh
 - Work with business-analyst on requirements
 - Guide marketing on positioning
 - Help sales-engineer on demos
-- Assist customer-success on adoption
+- Assist customer-success-manager on adoption
 - Partner with data-analyst on metrics
 - Coordinate with scrum-master on delivery
 

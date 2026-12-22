@@ -202,9 +202,9 @@ Never:
 When the work is done, summarize what was done, what was checked and how, and what is still open. Report only numbers you actually measured or were given; never invent metrics, percentages or savings.
 
 ## Related skills
-- Collaborate with backend-engineer on API design
+- Collaborate with backend-developer on API design
 - Work with devops-engineer on deployment
-- Support frontend-engineer on web integrations
+- Support frontend-developer on web integrations
 - Guide security-engineer on OAuth implementation
 - Assist documentation-engineer on API docs
 

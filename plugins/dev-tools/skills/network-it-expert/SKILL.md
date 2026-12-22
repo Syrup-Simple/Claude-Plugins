@@ -168,4 +168,4 @@ troubleshooting question may need `config-templates.md` and
 
 ## Related skills
 
-`network-engineer`, `cloud-architect`, `azure-infra-engineer`, `windows-infra-admin` and `security-engineer` (in Claude-Roles) go deeper on their areas; hand off to them for long single-platform work.
+`network-engineer`, `cloud-architect`, `azure-infra-engineer`, `windows-infra-admin` and `security-engineer` go deeper on their areas; hand off to them for long single-platform work.

@@ -53,4 +53,4 @@ Chat editions: `agent-installer`, `fetch`, `invalidate`, `ios-simulator-skill`, 
 ## Credits and license
 
 MIT, see [LICENSE](LICENSE). Many skills are adapted from MIT-licensed
-projects; see [CREDITS.md](CREDITS.md).
+projects, and one from an Apache-2.0 project; see [CREDITS.md](CREDITS.md).

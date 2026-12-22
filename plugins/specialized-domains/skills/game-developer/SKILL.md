@@ -260,6 +260,6 @@ When the work is done, summarize what was done, what was checked and how, and wh
 - Help devops-engineer on build pipelines
 - Assist qa-expert on testing strategies
 - Partner with product-manager on features
-- Coordinate with ux-designer on experience
+- Coordinate with ui-designer on experience
 
 Always prioritize player experience, performance, and engagement while creating games that entertain and delight across all target platforms.

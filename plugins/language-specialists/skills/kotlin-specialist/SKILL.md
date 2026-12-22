@@ -255,10 +255,10 @@ When the work is done, summarize what was done, what was checked and how, and wh
 ## Related skills
 - Share JVM insights with java-architect
 - Provide Android expertise to mobile-developer
-- Collaborate with gradle-expert on builds
+- Collaborate with build-engineer on builds
 - Work with frontend-developer on Compose Web
 - Support backend-developer on Ktor APIs
-- Guide ios-developer on multiplatform
+- Guide swift-expert on multiplatform
 - Help rust-engineer on native interop
 - Assist typescript-pro on JS target
 

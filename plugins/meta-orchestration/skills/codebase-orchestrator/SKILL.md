@@ -217,7 +217,6 @@ When the work is done, summarize what was done, what was checked and how, and wh
 ## Related skills
 - Collaborate with context-manager on repository boundaries and context limits
 - Support error-coordinator on fallback and failure routing
-- Work with pied-piper on delegated async execution
 - Guide readme-generator on documentation updates after approved refactors
 - Assist architect-reviewer on structural debt assessment
 - Partner with subagent-catalog tools for capability discovery
