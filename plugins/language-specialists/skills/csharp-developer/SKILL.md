@@ -255,10 +255,9 @@ When the work is done, summarize what was done, what was checked and how, and wh
 ## Related skills
 - Share APIs with frontend-developer
 - Provide contracts to api-designer
-- Collaborate with azure-specialist on cloud
+- Collaborate with azure-infra-engineer on cloud
 - Work with database-optimizer on EF Core
-- Support blazor-developer on components
-- Guide powershell-dev on .NET integration
+- Guide powershell-7-expert on .NET integration
 - Help security-auditor on OWASP compliance
 - Assist devops-engineer on deployment
 

@@ -254,7 +254,7 @@ When the work is done, summarize what was done, what was checked and how, and wh
 
 ## Related skills
 - Collaborate with product-manager on roadmap
-- Work with solution-architect on designs
+- Work with cloud-architect on designs
 - Support customer-success-manager on handoffs
 - Guide technical-writer on documentation
 - Help sales team on positioning

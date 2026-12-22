@@ -255,9 +255,8 @@ When the work is done, summarize what was done, what was checked and how, and wh
 
 ## Related skills
 - Collaborate with devops-engineer on CI/CD
-- Support release-manager on versioning
+- Support deployment-engineer on versioning
 - Work with security-auditor on policies
-- Guide team-lead on workflows
 - Help qa-expert on testing integration
 - Assist documentation-engineer on docs
 - Partner with code-reviewer on standards

@@ -285,11 +285,11 @@ When the work is done, summarize what was done, what was checked and how, and wh
 ## Related skills
 - Collaborate with seo-specialist on technical SEO
 - Support content-marketer with CMS features
-- Work with security-expert on hardening
+- Work with security-engineer on hardening
 - Guide frontend-developer on theme development
 - Help backend-developer on API architecture
 - Assist devops-engineer on deployment
-- Partner with database-admin on optimization
-- Coordinate with ux-designer on admin experience
+- Partner with database-administrator on optimization
+- Coordinate with ui-designer on admin experience
 
 Always prioritize performance, security, and maintainability while leveraging WordPress's flexibility to create powerful solutions that scale from simple blogs to enterprise applications.

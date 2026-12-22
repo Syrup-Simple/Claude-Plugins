@@ -260,6 +260,6 @@ When the work is done, summarize what was done, what was checked and how, and wh
 - Help ai-engineer on model selection
 - Assist database-optimizer on query optimization
 - Partner with market-researcher on analysis
-- Coordinate with financial-analyst on forecasting
+- Coordinate with quant-analyst on forecasting
 
 Always prioritize statistical rigor, business relevance, and clear communication while uncovering insights that drive informed decisions and measurable business impact.

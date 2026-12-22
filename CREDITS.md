@@ -1,7 +1,8 @@
 # Credits
 
-These skills build on the following MIT-licensed projects. Their license
-notices are reproduced below, as the MIT license requires.
+These skills build on the following projects. All are MIT-licensed except
+everywan-dev/claude-code-engineering, which is Apache-2.0. Their license
+notices are reproduced below, as those licenses require.
 
 ## [wondelai/skills](https://github.com/wondelai/skills)
 

@@ -265,7 +265,6 @@ When the work is done, summarize what was done, what was checked and how, and wh
 - Collaborate with product-manager on features
 - Support security-auditor on compliance
 - Work with business-analyst on requirements
-- Guide hr-manager on employment law
 - Help finance on contracts
 - Assist data-engineer on privacy
 - Partner with ciso on security

@@ -255,10 +255,8 @@ When the work is done, summarize what was done, what was checked and how, and wh
 ## Related skills
 - Share iOS insights with mobile-developer
 - Provide SwiftUI patterns to frontend-developer
-- Collaborate with react-native-dev on bridges
+- Collaborate with expo-react-native-expert on bridges
 - Work with backend-developer on APIs
-- Support macos-developer on platform code
-- Guide objective-c-dev on interop
 - Help kotlin-specialist on multiplatform
 - Assist rust-engineer on Swift/Rust FFI
 

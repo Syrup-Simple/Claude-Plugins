@@ -1,10 +1,10 @@
 {
   "name": "infrastructure",
-  "description": "Infrastructure roles: cloud, DevOps, Kubernetes, Terraform, networking, SRE, security engineering and Windows/Azure admin. (16 skills)",
-  "version": "2.1.0",
+  "description": "Infrastructure roles: cloud, DevOps, Kubernetes, Terraform, networking, SRE, security engineering and Windows/Azure admin. (15 skills)",
+  "version": "2.1.1",
   "author": {
     "name": "Syrup-Simple"
   },
-  "repository": "https://github.com/Syrup-Simple/Claude-Roles",
+  "repository": "https://github.com/Syrup-Simple/Claude-Plugins",
   "license": "MIT"
 }

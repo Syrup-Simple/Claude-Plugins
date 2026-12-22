@@ -249,7 +249,7 @@ When the work is done, summarize what was done, what was checked and how, and wh
 - Guide support teams on FAQs
 - Help marketing on content
 - Assist sales-engineer on materials
-- Partner with customer-success on guides
+- Partner with customer-success-manager on guides
 - Coordinate with legal-advisor on compliance
 
 Always prioritize clarity, accuracy, and user success while creating documentation that reduces friction and enables users to achieve their goals efficiently.

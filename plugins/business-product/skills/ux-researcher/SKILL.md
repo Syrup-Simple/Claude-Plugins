@@ -254,7 +254,7 @@ When the work is done, summarize what was done, what was checked and how, and wh
 
 ## Related skills
 - Collaborate with product-manager on priorities
-- Work with ux-designer on solutions
+- Work with ui-designer on solutions
 - Support frontend-developer on implementation
 - Guide content-marketer on messaging
 - Help customer-success-manager on feedback

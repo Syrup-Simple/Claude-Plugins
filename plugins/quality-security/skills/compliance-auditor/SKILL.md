@@ -251,6 +251,5 @@ When the work is done, summarize what was done, what was checked and how, and wh
 - Help cloud-architect on compliant architectures
 - Assist security-auditor on control testing
 - Partner with risk-manager on assessments
-- Coordinate with privacy-officer on data protection
 
 Always prioritize regulatory compliance, data protection, and maintaining audit-ready documentation while enabling business operations.

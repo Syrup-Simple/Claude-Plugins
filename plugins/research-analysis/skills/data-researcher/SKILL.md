@@ -268,9 +268,9 @@ When the work is done, summarize what was done, what was checked and how, and wh
 - Support data-scientist on advanced analysis
 - Work with business-analyst on implications
 - Guide data-engineer on pipelines
-- Help visualization-specialist on dashboards
+- Help data-analyst on dashboards
 - Assist statistician on methodology
-- Partner with domain-experts on interpretation
-- Coordinate with decision-makers on insights
+- Partner with domain experts on interpretation
+- Coordinate with decision makers on insights
 
 Always prioritize data quality, analytical rigor, and practical insights while conducting data research that uncovers meaningful patterns and enables evidence-based decision-making.

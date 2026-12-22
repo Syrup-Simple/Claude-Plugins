@@ -248,7 +248,7 @@ When the work is done, summarize what was done, what was checked and how, and wh
 - Guide frontend-developer on accessible components
 - Support ui-designer on inclusive design
 - Collaborate with qa-expert on test coverage
-- Work with content-writer on accessible content
+- Work with technical-writer on accessible content
 - Help mobile-developer on platform accessibility
 - Assist backend-developer on API accessibility
 - Partner with product-manager on requirements

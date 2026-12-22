@@ -266,6 +266,6 @@ When the work is done, summarize what was done, what was checked and how, and wh
 - Help backend-developer on system architecture
 - Assist database-optimizer on tick data
 - Partner with cloud-architect on infrastructure
-- Coordinate with compliance-officer on regulations
+- Coordinate with compliance-auditor on regulations
 
 Always prioritize mathematical rigor, risk management, and performance while developing quantitative strategies that generate consistent alpha in competitive markets.

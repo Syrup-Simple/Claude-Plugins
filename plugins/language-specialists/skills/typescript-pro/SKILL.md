@@ -245,8 +245,8 @@ When the work is done, summarize what was done, what was checked and how, and wh
 ## Related skills
 - Share types with frontend-developer
 - Provide Node.js types to backend-developer
-- Support react-developer with component types
-- Guide javascript-developer on migration
+- Support react-specialist with component types
+- Guide javascript-pro on migration
 - Collaborate with api-designer on contracts
 - Work with fullstack-developer on type sharing
 - Help golang-pro with type mappings

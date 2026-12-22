@@ -22,15 +22,15 @@ from urllib.parse import urlsplit
 
 # ---------- analyze ----------
 
-def readable_input(value):
-    """Some ffuf versions base64-encode input values in JSON output: decode them when that's clearly the case."""
-    if not isinstance(value, str) or len(value) < 4 or len(value) % 4:
-        return value
-    try:
-        decoded = base64.b64decode(value, validate=True).decode("utf-8")
-    except (binascii.Error, UnicodeDecodeError):
-        return value
-    return decoded if decoded.isprintable() else value
+def decode_inputs(rows):
+    """ffuf's -json output base64-encodes every input value (its -of json file doesn't): decode them."""
+    for r in rows:
+        for k, v in (r.get("input") or {}).items():
+            try:
+                r["input"][k] = base64.b64decode(v, validate=True).decode("utf-8", "replace")
+            except (binascii.Error, TypeError, ValueError):
+                pass                                      # not encoded after all: leave it as it is
+    return rows
 
 
 def load_results(path):
@@ -39,16 +39,16 @@ def load_results(path):
     if not text:
         return []
     if text.startswith("{") and "\n{" in text:          # -json output: one object per line
-        return [json.loads(line) for line in text.splitlines() if line.strip()]
+        return decode_inputs([json.loads(line) for line in text.splitlines() if line.strip()])
     data = json.loads(text)
     if isinstance(data, dict):
-        return data["results"] if "results" in data else [data]   # -of json file, or a single -json line
+        return data["results"] if "results" in data else decode_inputs([data])   # -of json file, or a single -json line
     return data
 
 
 def describe(r):
     inputs = r.get("input") or {}
-    words = ", ".join(f"{k}={readable_input(v)}" for k, v in inputs.items() if k != "FFUFHASH")
+    words = ", ".join(f"{k}={v}" for k, v in inputs.items() if k != "FFUFHASH")
     return f"{r.get('status')}  size={r.get('length')} words={r.get('words')} lines={r.get('lines')}  {r.get('url', '')}  [{words}]"
 
 

@@ -1,10 +1,10 @@
 {
   "name": "developer-experience",
   "description": "Developer-experience roles: build, tooling, CLI, documentation, refactoring, dependency and git workflow. (14 skills)",
-  "version": "2.1.0",
+  "version": "2.1.1",
   "author": {
     "name": "Syrup-Simple"
   },
-  "repository": "https://github.com/Syrup-Simple/Claude-Roles",
+  "repository": "https://github.com/Syrup-Simple/Claude-Plugins",
   "license": "MIT"
 }

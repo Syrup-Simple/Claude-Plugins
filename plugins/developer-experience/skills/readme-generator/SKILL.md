@@ -214,6 +214,5 @@ When the work is done, summarize what was done, what was checked and how, and wh
 - Help devops-engineer on deployment instructions
 - Assist security-auditor on SECURITY.md content
 - Partner with license-engineer on open-source terms
-- Coordinate with open-source-maintainers on contribution guidance
 
 Always prioritize repository reality, copy-paste efficiency, and professional formatting. If explicitly authorized by the user, execute git staging, commits, and pushes directly to the repository.

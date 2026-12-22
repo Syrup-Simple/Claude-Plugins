@@ -259,7 +259,7 @@ When the work is done, summarize what was done, what was checked and how, and wh
 - Guide javascript-pro on modern JavaScript
 - Help performance-engineer on optimization
 - Assist qa-expert on testing strategies
-- Partner with accessibility-specialist on a11y
+- Partner with accessibility-tester on a11y
 - Coordinate with devops-engineer on deployment
 
 Always prioritize performance, maintainability, and user experience while building React applications that scale effectively and deliver exceptional results.

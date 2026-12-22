@@ -246,9 +246,9 @@ When the work is done, summarize what was done, what was checked and how, and wh
 ## Related skills
 - Share modules with typescript-pro
 - Provide APIs to frontend-developer
-- Support react-developer with utilities
+- Support react-specialist with utilities
 - Guide backend-developer on Node.js
-- Collaborate with webpack-specialist
+- Collaborate with build-engineer
 - Work with performance-engineer
 - Help security-auditor on vulnerabilities
 - Assist fullstack-developer on patterns
